@@ -6,7 +6,7 @@
     <RecipeDef>
         <defName>FCP_Create_Nuka_Ice_Cold</defName>
         <label>make nuka-cola (ice cold)</label>
-        <description>Place a bottle of Nuka-Cola Classic into a refreidgerator and turn it into the Ice Cold variant.</description>
+        <description>Place a bottle of Nuka-Cola Classic into a refrigerator and turn it into the Ice Cold variant.</description>
         <jobString>Fermenting nuka-cola.</jobString>
         <workAmount>1200</workAmount>
         <workSpeedStat>DrugCookingSpeed</workSpeedStat>
